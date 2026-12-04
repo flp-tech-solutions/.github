@@ -118,8 +118,8 @@ usa criptografia **pós-quântica** (X25519MLKEM768).
 </tr>
 </table>
 
-Também aberto: [mini-erp-financeiro](https://github.com/flp-tech-solutions/mini-erp-financeiro), um ERP financeiro
-de estudo em ASP.NET Core (contas a pagar e receber, contabilidade, CNAB e conciliação).
+Em breve: **Yoppi FinFlow**, um ERP financeiro open source em .NET 10 + PostgreSQL para estudar de verdade (contas a
+pagar e receber, aprovação por alçada, conciliação, contabilidade por partida dobrada, CNAB e IA).
 
 ## 🛠️ Sob medida
 
