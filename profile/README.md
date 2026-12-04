@@ -118,8 +118,9 @@ usa criptografia **pós-quântica** (X25519MLKEM768).
 </tr>
 </table>
 
-Em breve: **Yoppi FinFlow**, um ERP financeiro open source em .NET 10 + PostgreSQL para estudar de verdade (contas a
-pagar e receber, aprovação por alçada, conciliação, contabilidade por partida dobrada, CNAB e IA).
+Também aberto: **[yoppi-finflow](https://github.com/flp-tech-solutions/yoppi-finflow)**, um ERP financeiro em .NET 10 +
+PostgreSQL para estudar de verdade: contas a pagar e receber, aprovação por alçada, conciliação, contabilidade por
+partida dobrada, CNAB, chat em tempo real e IA.
 
 ## 🛠️ Sob medida
 
