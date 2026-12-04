@@ -84,7 +84,7 @@ o primeiro commit e deploy contínuo.
 ## 🔗 Como tudo se conecta
 
 ```mermaid
-flowchart LR
+flowchart TB
     Scanner["🌍 Scanner"] -- "assistente com IA" --> Flow["💬 Flow"]
     Flow -- "suporte e alertas" --> Academy["🎓 Academy"]
     Flow -- "WhatsApp: lembretes de estudo" --> Academy
