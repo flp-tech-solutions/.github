@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" role="img" aria-labelledby="t d">
+  <title id="t">Ecossistema Yoppi</title>
+  <desc id="d">Seis produtos Yoppi no ar, ligados entre si: Flow, Gestão, Academy, Health, Insights e Scanner.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b1f"/>
+      <stop offset="1" stop-color="#141a52"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e2766"/>
+      <stop offset="1" stop-color="#121848"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .f { font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif; }
+    .link { fill: none; stroke: #818cf8; stroke-opacity: .45; stroke-width: 2; stroke-dasharray: 6 8; animation: flow 1.6s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -28; } }
+    .live { animation: live 2s ease-in-out infinite; }
+    @keyframes live { 0%, 100% { opacity: 1 } 50% { opacity: .25 } }
+    .card { animation: show .8s ease-out both; }
+    @keyframes show { from { opacity: 0 } to { opacity: 1 } }
+    .c2 { animation-delay: .15s } .c3 { animation-delay: .3s } .c4 { animation-delay: .45s } .c5 { animation-delay: .6s } .c6 { animation-delay: .75s }
+    .ico { fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+
+  <rect width="1280" height="560" rx="18" fill="url(#bg)"/>
+  <text class="f" x="64" y="66" font-size="30" font-weight="800" fill="#fff">Ecossistema Yoppi</text>
+  <text class="f" x="64" y="96" font-size="17" fill="#a5b4fc">Seis produtos no ar, que conversam entre si por API: o que um sabe, o outro aproveita.</text>
+
+  <!-- Conexões reais entre os produtos -->
+  <path class="link" d="M424 214 H452"/>
+  <path class="link" d="M828 214 H856"/>
+  <path class="link" d="M254 300 V350"/>
+  <path class="link" d="M424 420 H452"/>
+  <path class="link" d="M828 420 H856"/>
+  <path class="link" d="M1026 300 V350"/>
+
+  <!-- Linha 1 -->
+  <g class="card f">
+    <rect x="64" y="128" width="360" height="172" rx="16" fill="url(#card)" stroke="#6366f1" stroke-opacity=".55"/>
+    <rect x="88" y="152" width="48" height="48" rx="12" fill="#5b5ef5"/>
+    <path class="ico" d="M100 166 h24 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-12 l-7 6 v-6 h-5 a4 4 0 0 1 -4 -4 v-12 a4 4 0 0 1 4 -4 z"/>
+    <text x="152" y="174" font-size="22" font-weight="800" fill="#fff">Flow</text>
+    <text x="152" y="196" font-size="14" fill="#a5b4fc">flow.yoppi.com.br</text>
+    <text x="88" y="236" font-size="15" fill="#e0e7ff">Atendimento por WhatsApp, chat,</text>
+    <text x="88" y="256" font-size="15" fill="#e0e7ff">e-mail e telefone, com IA.</text>
+    <circle class="live" cx="392" cy="160" r="5" fill="#34d399"/><text x="382" y="165" font-size="12" text-anchor="end" fill="#6ee7b7">no ar</text>
+  </g>
+  <g class="card c2 f">
+    <rect x="460" y="128" width="360" height="172" rx="16" fill="url(#card)" stroke="#6366f1" stroke-opacity=".55"/>
+    <rect x="484" y="152" width="48" height="48" rx="12" fill="#0ea5e9"/>
+    <path class="ico" d="M496 164 h10 v10 h-10 z M512 164 h10 v10 h-10 z M496 180 h10 v10 h-10 z M512 180 h10 v10 h-10 z"/>
+    <text x="548" y="174" font-size="22" font-weight="800" fill="#fff">Gestão</text>
+    <text x="548" y="196" font-size="14" fill="#a5b4fc">gestao.yoppi.com.br</text>
+    <text x="484" y="236" font-size="15" fill="#e0e7ff">Clientes, pipeline, horas e</text>
+    <text x="484" y="256" font-size="15" fill="#e0e7ff">recebíveis em um painel.</text>
+    <circle class="live" cx="788" cy="160" r="5" fill="#34d399"/><text x="778" y="165" font-size="12" text-anchor="end" fill="#6ee7b7">no ar</text>
+  </g>
+  <g class="card c3 f">
+    <rect x="856" y="128" width="360" height="172" rx="16" fill="url(#card)" stroke="#6366f1" stroke-opacity=".55"/>
+    <rect x="880" y="152" width="48" height="48" rx="12" fill="#8b5cf6"/>
+    <path class="ico" d="M890 172 l14 -7 l14 7 l-14 7 z M896 175 v8 c4 4 12 4 16 0 v-8 M918 172 v9"/>
+    <text x="944" y="174" font-size="22" font-weight="800" fill="#fff">Academy</text>
+    <text x="944" y="196" font-size="14" fill="#a5b4fc">academy.yoppi.com.br</text>
+    <text x="880" y="236" font-size="15" fill="#e0e7ff">Escola online com a sua marca,</text>
+    <text x="880" y="256" font-size="15" fill="#e0e7ff">trilhas e lembrete no WhatsApp.</text>
+    <circle class="live" cx="1184" cy="160" r="5" fill="#34d399"/><text x="1174" y="165" font-size="12" text-anchor="end" fill="#6ee7b7">no ar</text>
+  </g>
+
+  <!-- Linha 2 -->
+  <g class="card c4 f">
+    <rect x="64" y="350" width="360" height="172" rx="16" fill="url(#card)" stroke="#6366f1" stroke-opacity=".55"/>
+    <rect x="88" y="374" width="48" height="48" rx="12" fill="#ef4444"/>
+    <path class="ico" d="M94 398 h8 l4 -9 l6 18 l4 -9 h12"/>
+    <text x="152" y="396" font-size="22" font-weight="800" fill="#fff">Health</text>
+    <text x="152" y="418" font-size="14" fill="#a5b4fc">health.yoppi.com.br</text>
+    <text x="88" y="458" font-size="15" fill="#e0e7ff">Glosa, XML TISS, tabela TUSS e</text>
+    <text x="88" y="478" font-size="15" fill="#e0e7ff">auditoria do plano de saúde.</text>
+    <circle class="live" cx="392" cy="382" r="5" fill="#34d399"/><text x="382" y="387" font-size="12" text-anchor="end" fill="#6ee7b7">no ar</text>
+  </g>
+  <g class="card c5 f">
+    <rect x="460" y="350" width="360" height="172" rx="16" fill="url(#card)" stroke="#6366f1" stroke-opacity=".55"/>
+    <rect x="484" y="374" width="48" height="48" rx="12" fill="#f59e0b"/>
+    <path class="ico" d="M496 410 v-8 M504 410 v-16 M512 410 v-11 M520 410 v-20 M494 412 h30"/>
+    <text x="548" y="396" font-size="22" font-weight="800" fill="#fff">Insights</text>
+    <text x="548" y="418" font-size="14" fill="#a5b4fc">insights.yoppi.com.br</text>
+    <text x="484" y="458" font-size="15" fill="#e0e7ff">Pergunte aos dados da empresa</text>
+    <text x="484" y="478" font-size="15" fill="#e0e7ff">em português; gráfico na hora.</text>
+    <circle class="live" cx="788" cy="382" r="5" fill="#34d399"/><text x="778" y="387" font-size="12" text-anchor="end" fill="#6ee7b7">no ar</text>
+  </g>
+  <g class="card c6 f">
+    <rect x="856" y="350" width="360" height="172" rx="16" fill="url(#card)" stroke="#6366f1" stroke-opacity=".55"/>
+    <rect x="880" y="374" width="48" height="48" rx="12" fill="#10b981"/>
+    <circle class="ico" cx="904" cy="398" r="13"/>
+    <path class="ico" d="M891 398 h26 M904 385 c-6 7 -6 19 0 26 c6 -7 6 -19 0 -26"/>
+    <text x="944" y="396" font-size="22" font-weight="800" fill="#fff">Scanner</text>
+    <text x="944" y="418" font-size="14" fill="#a5b4fc">scanner.yoppi.com.br · open source</text>
+    <text x="880" y="458" font-size="15" fill="#e0e7ff">O planeta ao vivo e a segurança</text>
+    <text x="880" y="478" font-size="15" fill="#e0e7ff">do seu site, até pós-quântica.</text>
+    <circle class="live" cx="1184" cy="382" r="5" fill="#34d399"/><text x="1174" y="387" font-size="12" text-anchor="end" fill="#6ee7b7">no ar</text>
+  </g>
+</svg>
